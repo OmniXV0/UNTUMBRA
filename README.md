@@ -43,7 +43,12 @@ My contributions included:
 
 ## Videos
 
+### Official Game Trailer
+
 [![UNTUMBRA Official Trailer](TrailerThumbnail.PNG)](https://www.youtube.com/watch?v=pE8SUhhWZRA)
+
+### Developer Interview
+
 [Watch the Developer Interview](https://www.youtube.com/watch?v=fBnfcRrnOkc)
 
 ## Development Team
