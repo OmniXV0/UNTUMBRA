@@ -43,8 +43,8 @@ My contributions included:
 
 ## Videos
 
-- [Official Game Trailer](INSERT_LINK)
-- [Developer Interview](INSERT_LINK)
+- [Official Game Trailer](https://www.youtube.com/watch?v=pE8SUhhWZRA)
+- [Developer Interview](https://www.youtube.com/watch?v=fBnfcRrnOkc)
 
 ## Development Team
 
