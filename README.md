@@ -1,20 +1,14 @@
 # UNTUMBRA
 
-You are the last of your kind. Slash, dash, and shoot your
-way through swarms of enemies as you defend your homeland
-and survive to your inevitable end. Unleash your vengeance
-- for Untumbra!
+You are the last of your kind. Slash, dash, and shoot your way through swarms of enemies as you defend your homeland and survive to your inevitable end. Unleash your vengeance - for Untumbra!
 
 ## Project Overview
 
-UNTUMBRA is a 2D arcade arena survival game developed
-as a team project at Dakota State University.
+UNTUMBRA is a 2D arcade arena survival game developed as a team project at Dakota State University.
 
 ## My Contributions
 
-As the team leader, programmer, and project manager,
-I led the development of UNTUMBRA and wrote all of
-the game's code.
+As the team leader, programmer, and project manager, I led the development of UNTUMBRA and wrote all of the game's code.
 
 My contributions included:
 
